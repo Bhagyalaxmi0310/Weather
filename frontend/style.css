@@ -1,0 +1,84 @@
+/* Cleaned styles.css with same background color effect */
+
+/* Body with background image and blue overlay */
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding-top: 50px;
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  position: relative;
+  
+}
+
+/* Semi-transparent blue overlay */
+body::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(30, 144, 255, 0.3); /* same overlay color */
+  z-index: 0;
+}
+
+/* Heading */
+h1 {
+  font-size: 32px;
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 20px;
+  text-shadow: 1px 1px 5px rgba(0,0,0,0.7);
+  position: relative;
+  z-index: 1;
+}
+
+/* Input styling */
+input {
+  padding: 10px 15px;
+  margin: 10px 5px;
+  font-size: 16px;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+  position: relative;
+  z-index: 1;
+}
+
+/* Button styling */
+button {
+  padding: 10px 20px;
+  margin: 10px 5px;
+  font-size: 16px;
+  border-radius: 5px;
+  border: none;
+  background-color: #1E90FF;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  position: relative;
+  z-index: 1;
+}
+
+button:hover {
+  background-color: #0b63c6;
+}
+
+/* Weather/results box */
+#weatherDisplay {
+  margin-top: 20px;
+  padding: 20px;
+  width: 300px;
+  background-color: rgba(0,0,0,0.5);
+  border-radius: 10px;
+  font-size: 18px;
+  color: white;
+  position: relative;
+  z-index: 1;
+}
